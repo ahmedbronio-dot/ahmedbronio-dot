@@ -1,72 +1,118 @@
 <div align="center">
 
-# 👋 Hey, I'm Ahmed Bronio
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1220&height=200&section=header&text=AHMED%20BRONIO&fontSize=55&fontColor=F5B942&fontAlignY=38&desc=Web%20Developer%20%7C%20Python%20Programmer&descAlignY=60&descSize=18" width="100%" />
 
-### Web Developer | Python Programmer | Digital Product Builder
+<br/>
 
-**Building ideas into real-world digital experiences.**
+### Building Ideas Into Digital Experiences 🚀
 
-[![Instagram](https://img.shields.io/badge/Instagram-ahmed__ramybronio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ahmed_ramybronio/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ahmed_ramybronio/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedbronio@gmail.com)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm **Ahmed Bronio**.
+
+I'm passionate about programming, web development, and building useful digital products.
+
+- 🌐 Interested in creating modern web applications.
+- 💻 Working with HTML and CSS.
+- 🐍 Learning and developing with Python.
+- 🚀 Built and published three independent web applications.
+- 📚 Currently expanding my programming knowledge.
+- 🎯 Always learning and improving.
+
+---
+
+## 🛠️ Tech Stack
+
+### My Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,python&theme=dark" />
+
+</div>
+
+### Currently Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js&theme=dark" />
+
+**JavaScript**
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🚀 Featured Projects
 
-I'm Ahmed Bronio, a developer passionate about creating modern web applications and digital products.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 💻 Interested in Web Development and Programming.
-- 🌐 Building real-world web applications.
-- 🐍 Working with Python.
-- 📚 Continuously learning and improving my skills.
-- 🎯 Focused on creating useful and user-friendly experiences.
+<h3 align="center">⚽ Raya & Sofara V1</h3>
+
+<p align="center">
+Football Booking & Match Organization Platform
+</p>
+
+<p align="center">
+<a href="https://rayah-and-sofara.vercel.app/">
+<img src="https://img.shields.io/badge/Visit%20Application-16A34A?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">⚽ Raya & Sofara V2</h3>
+
+<p align="center">
+An independent football booking application with a different design and user experience.
+</p>
+
+<p align="center">
+<a href="https://raya-sofara.vercel.app/">
+<img src="https://img.shields.io/badge/Visit%20Application-16A34A?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<h3>📚 English Club</h3>
+
+Interactive English learning platform featuring grammar, vocabulary, challenges, and learning activities.
+
+<a href="https://english-club-eg.vercel.app/">
+<img src="https://img.shields.io/badge/Visit%20English%20Club-F5B942?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Technical Skills
+## 📊 GitHub Statistics
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=ahmedbronio-dot&show_icons=true&theme=tokyonight&hide_border=true&title_color=F5B942&icon_color=16A34A" width="48%" />
 
-</div>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedbronio-dot&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
-### 📖 Currently Learning
+<br/><br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
----
-
-## 🌟 Featured Projects
-
-### ⚽ 01. Raya & Sofara — Version 1
-
-A football booking and match organization platform.
-
-<a href="https://rayah-and-sofara.vercel.app/">🌐 Visit Live Application</a>
-
-### ⚽ 02. Raya & Sofara — Version 2
-
-An independent application with a different design and user experience, built around football booking and match organization.
-
-<a href="https://raya-sofara.vercel.app/">🌐 Visit Live Application</a>
-
-### 📚 03. English Club
-
-An interactive English learning platform featuring educational tools and learning activities.
-
-<a href="https://english-club-eg.vercel.app/">🌐 Visit Live Application</a>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=ahmedbronio-dot&style=for-the-badge&color=16A34A)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedbronio-dot&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
@@ -76,9 +122,17 @@ An interactive English learning platform featuring educational tools and learnin
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ahmed_ramybronio/)
+<a href="https://www.instagram.com/ahmed_ramybronio/">
+<img src="https://img.shields.io/badge/Instagram-ahmed__ramybronio-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedbronio@gmail.com)
+<a href="mailto:ahmedbronio@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ahmedbronio-dot&label=PROFILE%20VIEWS&color=16A34A&style=for-the-badge" />
 
 </div>
 
@@ -86,8 +140,8 @@ An interactive English learning platform featuring educational tools and learnin
 
 <div align="center">
 
-### Thanks for visiting my profile! ⭐
+### ⭐ Always Learning. Always Building. Always Improving.
 
-**Always Learning • Always Building • Always Improving**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1220&height=100&section=footer" width="100%"/>
 
 </div>
