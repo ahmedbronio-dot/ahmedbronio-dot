@@ -10,6 +10,12 @@
 <a href="mailto:ahmedbronio@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-F5B942?style=for-the-badge&logo=gmail&logoColor=black" />
 </a>
+<a href="https://github.com/ahmedbronio-dot?tab=followers">
+<img src="https://img.shields.io/github/followers/ahmedbronio-dot?label=Followers&style=for-the-badge&color=16A34A&logo=github" />
+</a>
+<a href="https://github.com/ahmedbronio-dot?tab=repositories">
+<img src="https://img.shields.io/badge/Public%20Repositories-1-F5B942?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
 </div>
 
